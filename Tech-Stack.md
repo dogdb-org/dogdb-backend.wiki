@@ -1,5 +1,8 @@
 # Frontend
-TODO fill out.
+Next.js / React.js 
+TypeScript
+TailwindCSS
+Shadcn Components
 
 # Backend
 ExpressJS + Typescript [https://expressjs.com/](https://expressjs.com/)  
